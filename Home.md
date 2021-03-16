@@ -40,11 +40,11 @@
 
 # 配置说明
 
-    git clone https://github.com/ZEROKISEKI/hexo-theme-gal.git themes/gal
+    git clone https://github.com/fnsflm/hexo-theme-gal.git themes/gal
     
     or 
     
-    git clone https://github.com/ZEROKISEKI/hexo-theme-gal.git themes/gal --depth 1
+    git clone https://github.com/fnsflm/hexo-theme-gal.git themes/gal --depth 1
 
 ## 使用该主题前要安装的东西:
 
@@ -116,7 +116,7 @@
     
 ## 主题的配置说明:
 
-主题配置说明在[wiki](https://github.com/ZEROKISEKI/hexo-theme-gal/wiki/%E4%B8%BB%E9%A2%98%E9%85%8D%E7%BD%AE%E8%AF%B4%E6%98%8E)
+主题配置说明在[wiki](https://github.com/fnsflm/hexo-theme-gal/wiki/%E4%B8%BB%E9%A2%98%E9%85%8D%E7%BD%AE%E8%AF%B4%E6%98%8E)
 
 更新：新开了一个issue，主题的一些新的配置说明将会写在这个issue上。 [issue #46](https://github.com/ZEROKISEKI/hexo-theme-gal/issues/46)
 
